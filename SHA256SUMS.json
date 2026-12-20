@@ -1,0 +1,16 @@
+{
+ "LICENSE": "d0bec7f053a699092952618ba49b06af9d8f383252081996725aa58f4e46e55a",
+ "README.md": "8936d4eda196e03a75009a452162cd1ddde3ae3489a3f6c683f74280bf5cd83f",
+ "code/fmd_outcome.py": "f8b5886201d9d4a1164f66f71ceb44fb5b5d5617d93897b1cf0c090682efeb0b",
+ "results/tables/S1_overlap.csv": "51d0727efb29f38992e40b08b8d958f7a8653fa11dc9a7694c34c5bfae58eb97",
+ "results/tables/S2_GATES_profile.csv": "89e61396c655521d7e8806f5c7acc8c189227f649f69f0c7cae034c815c9b028",
+ "results/tables/T0_flow.csv": "fc38926a024f17be6ad479d1c34f4aa2ccb9ad5a9f3950986f9c51d815d8c0bd",
+ "results/tables/T0_run.json": "166797bef322e142f24b45e39a1b97326013d7c9d30fe666df7436f684a04098",
+ "results/tables/T1_characteristics_by_FMD.csv": "a793d3c9074fb0778af2fe361e20c0499f5e07eb5d20a7a0d1c3206fc18b4c30",
+ "results/tables/T2_main_and_sensitivity.csv": "a9256130300018cb7959f2eac444befc802cf0d19cb17d593efd38534e0af5da",
+ "results/tables/T3_by_year.csv": "044a3af77d890ea2738f448e107575775f6c29791535ead94553d931d51d82ce",
+ "results/tables/T4_best_linear_projection.csv": "dbdd7347fdb42d39e53fe12a2fad6f614c2702ef2a6518279be02ead75238170",
+ "results/tables/T5_modifier_tests.csv": "004ca5555519227a521cbcc17bc9dfa5a50ac7f7a7e9cf4d847166c393707578",
+ "results/tables/T6_GATES_quintiles.csv": "a6c9f7f4afb68b09674fb6ad361ef28c3a7b1453b12a10b706224927fb347f2e",
+ "results/tables/T7_subgroup_effects.csv": "281f9cc963608fc3af2f4caa6e7e91ac8864e5d523f4c92c5fd124e5779a9fbd"
+}
