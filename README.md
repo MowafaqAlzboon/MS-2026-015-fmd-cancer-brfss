@@ -2,7 +2,7 @@
 
 Code and aggregated results of the study **Frequent Mental Distress and Cancer in US Adults: Doubly Robust Machine Learning on BRFSS** (MS-2026-015).
 
-Author: Mowafaq Salem Alzboon, College of Applied Medical Sciences, Amman Arab University, Jordan (m.alzboon@aau.edu.jo).
+Author: Moayad Hussain Khataibeh (ORCID 0000-0001-5796-8280; m.khataibeh@aau.edu.jo), Department of Medical Sciences, College of Applied Medical Sciences, Amman Arab University, Amman, Jordan.
 
 ## Contents
 - `code/` — the analysis code that produced the results.
